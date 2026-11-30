@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arun S | Portfolio</title>
+<meta name="description" content="Portfolio of Arun S: CSE graduate skilled in Python, SQL, Power BI and Excel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1b1b3a; --paper:#f6f5ff; --violet:#6c4dff; --sun:#ffc833; --mint:#19c3a0; --pink:#ff5c8a;
+  --head:"Space Grotesk","Segoe UI",Arial,sans-serif; --body:"DM Sans","Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.65;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+nav b{font-family:var(--head);font-size:1.2rem}
+nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500}
+nav a:hover{color:var(--sun)}
+.hero{background:var(--violet);color:#fff;padding:72px 0 80px}
+.hero p.hi{font-family:var(--head);font-size:1.3rem;color:var(--sun)}
+.hero h1{font-family:var(--head);font-size:clamp(3.2rem,12vw,7rem);line-height:1;margin:8px 0 18px;letter-spacing:-0.03em}
+.hero p.sub{max-width:34em;font-size:1.15rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{font-family:var(--head);font-weight:700;padding:8px 16px;border-radius:999px;color:var(--ink)}
+.c1{background:var(--sun)}.c2{background:var(--mint)}.c3{background:var(--pink)}.c4{background:#fff}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{font-family:var(--head);font-weight:700;text-decoration:none;padding:12px 22px;border-radius:10px;background:var(--sun);color:var(--ink)}
+.btn.alt{background:transparent;color:#fff;border:2px solid #fff}
+section{padding:64px 0}
+h2{font-family:var(--head);font-size:2.2rem;margin-bottom:22px;display:inline-block;padding-bottom:6px;border-bottom:8px solid var(--sun)}
+#skills h2{border-color:var(--mint)}
+#journey h2{border-color:var(--pink)}
+#projects h2{border-color:var(--violet)}
+.about p{max-width:38em;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.skill{padding:22px;border-radius:14px;color:var(--ink)}
+.skill h3{font-family:var(--head);font-size:1.3rem}
+.skill p{font-size:.95rem;margin-top:4px}
+.s1{background:var(--sun)}.s2{background:var(--mint)}.s3{background:var(--pink)}.s4{background:#c9bfff}
+.band{background:var(--ink);color:#fff}
+.band .tl-date{color:var(--sun)}
+.tl{list-style:none;border-left:4px solid var(--pink);padding-left:22px;max-width:40em}
+.tl li{margin-bottom:26px;position:relative}
+.tl li::before{content:"";position:absolute;left:-31px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--sun);border:3px solid var(--ink)}
+.tl-date{font-family:var(--head);font-weight:700;color:var(--violet)}
+.tl h3{font-family:var(--head);font-size:1.2rem}
+.card{background:#fff;border:3px solid var(--ink);border-radius:14px;padding:24px;box-shadow:6px 6px 0 var(--violet)}
+.card h3{font-family:var(--head);margin-bottom:6px}
+.card small{display:block;margin-top:10px;color:#555}
+#contact{background:var(--mint)}
+#contact h2{border-color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.links a{font-family:var(--head);font-weight:700;background:var(--ink);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px}
+.links a:hover{background:var(--violet)}
+footer{background:var(--ink);color:#fff;text-align:center;padding:22px;font-size:.95rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <b>ArunVerse</b>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="hi">Hi, I'm</p>
+    <h1>Arun S</h1>
+    <p class="sub">Computer Science graduate who turns data into clear answers, using Python, SQL, Power BI and Excel.</p>
+    <div class="chips">
+      <span class="chip c1">Python</span>
+      <span class="chip c2">SQL</span>
+      <span class="chip c3">Power BI</span>
+      <span class="chip c4">Excel</span>
+    </div>
+    <div class="btns">
+      <a class="btn" href="#projects">See my projects</a>
+      <a class="btn alt" href="#contact">Contact me</a>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p>I hold a B.E. in Computer Science and Engineering and a diploma in Automobile Engineering, so I like understanding how things work, from engines to databases.</p>
+    <p>I currently work as a Branch Coordinator at Cholamandalam Finance, where I deal with customers and branch operations every day. I am building my data and software skills to move into a data or tech role.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="skill s1"><h3>Python</h3><p>Scripts and data handling.</p></div>
+      <div class="skill s2"><h3>SQL</h3><p>Querying and organizing data.</p></div>
+      <div class="skill s3"><h3>Power BI</h3><p>Dashboards and reports.</p></div>
+      <div class="skill s4"><h3>Excel</h3><p>Analysis, formulas and charts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="journey" class="band">
+  <div class="wrap">
+    <h2>My journey</h2>
+    <ul class="tl">
+      <li>
+        <div class="tl-date">Present</div>
+        <h3>Branch Coordinator, Cholamandalam Finance</h3>
+        <p>Customer service and branch coordination.</p>
+      </li>
+      <li>
+        <div class="tl-date">Internships</div>
+        <h3>AI and Android internships</h3>
+        <p>Hands-on experience building and learning in AI and Android development.</p>
+      </li>
+      <li>
+        <div class="tl-date">2022 – 2025</div>
+        <h3>B.E. Computer Science and Engineering</h3>
+        <p>Paavai College of Engineering, Namakkal.</p>
+      </li>
+      <li>
+        <div class="tl-date">2018 – 2021</div>
+        <h3>Diploma in Automobile Engineering</h3>
+        <p>KSR Polytechnic College, Tiruchengode.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="grid">
+      <!-- Replace this card with your real project. Copy the block to add more. -->
+      <div class="card">
+        <h3>ArunVerse Portfolio</h3>
+        <p>This website, built from scratch with HTML and CSS to showcase my skills and resume.</p>
+        <small>HTML · CSS</small>
+      </div>
+      <div class="card">
+        <h3>Your next project</h3>
+        <p>Add a Python script, SQL queries or a Power BI dashboard here, with a one-line description.</p>
+        <small>Coming soon</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Looking for a data or tech role? Let's talk.</p>
+    <div class="links">
+      <!-- Replace YOUR-EMAIL and YOUR-LINKEDIN with your real details. -->
+      <a href="mailto:YOUR-EMAIL@gmail.com">Email me</a>
+      <a href="https://github.com/arunsenthiraja-del">GitHub</a>
+      <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Arun S. Built with HTML and CSS.</footer>
+
+</body>
+</html>
